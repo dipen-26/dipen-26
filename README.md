@@ -1,16 +1,34 @@
-## Hi there 👋
+### Hi, I'm Dipen
 
-<!--
-**dipen-26/dipen-26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python developer in Ahmedabad, India, with 2+ years of production work in Django and FastAPI: multi-tenant SaaS, ERP and e-commerce used by real businesses. Now building LLM applications: RAG, evals and agents.
 
-Here are some ideas to get you started:
+#### Building now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[ERP Copilot](https://github.com/dipen-26/erp-copilot)** (in progress): ask a question about an ERP system's manuals and get an answer with citations, or a plain "not in the documents". Each tenant only ever searches its own documents. FastAPI, PostgreSQL with pgvector, hybrid search, and an eval set that runs in CI.
+
+#### What I've built at work
+
+Client and company code is private, so it is described here rather than linked.
+
+- **Multi-tenant ERP and e-commerce SaaS** (Django, Angular): 15+ modules with database-per-tenant isolation, onboarding 6+ clients across retail, textile, pharma and food. Per-tenant configuration cut new-client setup to 1-2 days with no code changes.
+- **AI content pipeline** (backend): pulls products from a client's catalogue API, prompts the OpenAI API with brand guidelines to write posts, routes drafts for client approval, and publishes approved posts on schedule to Instagram and Facebook through the Meta Graph API.
+- **AI voice sales agent** (in development, not yet deployed): built on LiveKit Agents to call leads in Hindi and Hinglish, qualify interest and book expert callbacks through LLM function calling. Deepgram speech-to-text, Sarvam text-to-speech with Cartesia fallback, Groq with Gemini failover.
+- **[GoStartup](https://gostartup.co.in/)**: a startup and investor discovery platform, built end to end in Django and React.
+- REST APIs and bug fixes for a US-based audiobook publisher, with code reviews alongside the client's engineers.
+- 10+ client projects delivered, including e-commerce stores with admin dashboards and business websites. I deploy and run Django backends on Linux servers with Nginx, Gunicorn, SSL and CI/CD.
+
+#### Stack
+
+- **Languages:** Python, SQL, TypeScript, JavaScript
+- **Backend:** Django, FastAPI, Pydantic, asyncio, REST APIs, webhooks, multi-tenant architecture, RBAC
+- **Data:** PostgreSQL, Redis, MongoDB
+- **AI:** OpenAI API, Groq, Gemini API, LiveKit Agents, function calling, provider failover, n8n
+- **DevOps:** Docker, Docker Compose, Nginx, Gunicorn, Linux, CI/CD, AWS
+- **Frontend:** React, Angular
+- **Learning now:** pgvector, hybrid search, RAG evaluation
+
+#### Reach me
+
+[LinkedIn](https://www.linkedin.com/in/dipen-sejpal-28753a2b0/) · dipen.sejpal26@gmail.com
+
+Open to Applied AI and Python backend roles, remote or with relocation.
